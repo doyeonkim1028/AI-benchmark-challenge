@@ -1,0 +1,13 @@
+{
+  "mode": "before",
+  "model": "gemini-3.8-flash",
+  "system_prompt_applied": false,
+  "system_prompt_sha256": null,
+  "thinking_level": "기본값(미지정)",
+  "max_output_tokens": "기본값(미지정)",
+  "temperature/top_p/top_k": "미지정 (해당 모델에서 폐지되어 전송하지 않음)",
+  "safety_settings": "기본값(미지정)",
+  "call_structure": "문항마다 독립 요청 1회 (대화 기록 없음). system_instruction 없음, user 메시지에 질문만",
+  "sdk": "google-genai 3.4.0",
+  "run_started_at": "2026-11-18T19:56:25"
+}

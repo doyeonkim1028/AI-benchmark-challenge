@@ -1,0 +1,25 @@
+{
+  "mode": "after",
+  "model": "gpt-6-luna",
+  "system_prompt_applied": true,
+  "system_prompt_sha256": "946aa550a3f5020ffe775fd0a21332e8ec10231d85f4c7e45f79baf17b264f1c",
+  "api": "OpenAI Responses API (POST /v1/responses)",
+  "reasoning_effort": "기본값(미지정, 모델 기본 medium)",
+  "max_output_tokens": "기본값(미지정)",
+  "temperature/top_p": "미지정 (전송하지 않음, 모델 기본값)",
+  "store": false,
+  "call_structure": "문항마다 독립 요청 1회 (대화 기록 없음). instructions에 프롬프트, input에 질문",
+  "sdk": "openai 3.55.0",
+  "run_started_at": "2026-11-19T10:44:12",
+  "applied_values_from_api": [
+    {
+      "max_output_tokens": null,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "temperature": 1.0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "verbosity": "medium"
+    }
+  ]
+}
